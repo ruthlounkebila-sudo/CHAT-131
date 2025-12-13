@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&display=swap');
+ font-family: "Noto Sans Georgian", sans-serif;
+
+ <style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+body{
+   background-color: #ffffff;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+ font-family: "Noto Sans Georgian", sans-serif;
+}
+
+header{
+   background-color: #264969;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  padding: 0,3rem;
+  max-height: 30%;
+  margin-bottom: 20px;
+}
+header{
+    display: flex;
+    justify-content: space-between;   
+}
+
+header img{
+   width: 200px;
+   float: left;
+   margin: 50px;
+   border-radius: 100px;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+   height: 200px;
+}
+
+/* espace dee navigation*/
+.nav-item  {
+ display: flex;
+  justify-items: center;
+    gap: 3rem;
+    margin: 50px;
+    padding: 15px;
+}
+.nav-item a {
+text-decoration: none;
+color: #ffffff;
+font-size: 25px;
+}
+
+.nav-item a:hover{
+color: #b4cde4;
+font-weight: bold;
+
+}
+
+main{
+  max-width: 900px;              /* Limite la largeur pour une lecture confortable */
+    margin: 40px auto;             /* Centre le bloc horizontalement avec marges verticales */
+    padding: 20px;                 /* Espace intérieur entre le contenu et le bord */
+    margin-top: 40px;
+    
+}
+
+/* font du h1*/
+.fontp img{
+
+width: 900px;
+   padding: 30px;
+}
+
+.font {
+   padding: 280px;
+   background-image: url(font.jpg) ;
+   
+   }
+  
+   
+/* titre h1*/
+
+h1{
+   font-family: "Noto Sans Georgian", sans-serif ;
+   color: #505033;
+   font-weight: bold;
+  text-align: center;
+  font-weight: bold;
+  font-size: 30px;
+  background-color: #ffffff;
+  border-left: #264969 solid 5px;
+
+  /*bouton reservation*/
+}
+.bouton{
+   background-color:#264969 ;
+   border-radius: 6px;               
+   color: white;
+   text-decoration: none;
+   padding: 10px;
+   
+}
+
+.bouton a:hover{
+   color: #b4cde4; /*espace reservation*/
+   font-weight: bold;
+}
+
+/* toute la section
+--------------------------*/
+
+section {
+  display: flex;
+    justify-content: space-between;  
+     
+}
+.experience{
+padding: 20px;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+   
+.experienc img{
+padding: 50px;
+gap: 2rem;
+}
+
+img{
+  height: 300px;
+  margin-top: 20px;
+  border-radius: 10px 0px 10px 0px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);;
+   border-left: #264969 solid 5px;
+}
+
+/* formulaire
+----------------------*/
+.formulaire {
+    display: flex; 
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+    width: 50%;
+    margin: 40px auto;
+    padding: 10px;
+    border: 1px solid #505033;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(0, 0, 0 );
+    }
+     fieldset{
+        border: 1px  solid #264969; 
+        border-radius: 8px;              /* coins arrondis */
+        padding: 20px;               /*espce interieur pour respirer*/
+        background-color: #fafbfc;/* couleur fond*/
+    }
+     legend{
+        color:  #505033; 
+        font-weight: 600;       
+        padding: 0 10px;  
+        font-size: 20px;      
+    }
+    
+      
+    /* footer*/
+    footer ul {
+  background-color: #264969;
+  margin: 0;
+  padding: 0;
+}
+
+h2{
+     font-family: "Noto Sans Georgian", sans-serif ;
+   color: #505033;
+   font-weight: bold;
+  text-align: center;
+}
+
+p{
+   font-family:  font-family: "Roboto", sans-serif;;
+}
+
+
+
